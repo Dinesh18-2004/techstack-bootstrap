@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TechStack — Modern Bootstrap 5 UI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="description" content="A clean, modern, responsive tech-themed website built with Bootstrap 5.">
+  </head>
+  <body class="d-flex flex-column min-vh-100">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">TechStack</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+          <a class="btn btn-primary ms-lg-3" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="bg-body-secondary">
+      <div class="container py-5">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1 class="display-5 fw-bold">Build fast. Ship faster.</h1>
+            <p class="lead text-body-secondary">A tech-themed Bootstrap starter that blends navbars, cards, modals, and forms into a clean, responsive UI. Remix freely for your projects.</p>
+            <div class="d-flex gap-2">
+              <a href="contact.html" class="btn btn-primary btn-lg">Start a project</a>
+              <a href="#features" class="btn btn-outline-secondary btn-lg">See features</a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded-4 border">
+              <iframe class="rounded-4" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Demo video placeholder" allowfullscreen></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features -->
+    <section id="features" class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-semibold">What you get</h2>
+          <p class="text-body-secondary mb-0">Bootstrap defaults, clean composition, and zero-friction deployment.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Responsive by default</h5>
+                <p class="card-text text-body-secondary">Grid, utilities, and components that scale from mobile to desktop without custom CSS.</p>
+                <span class="badge text-bg-primary">Bootstrap 5</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Composable UI</h5>
+                <p class="card-text text-body-secondary">Navbars, cards, modals, and forms combined into fresh layouts—not copied pages.</p>
+                <span class="badge text-bg-secondary">Remix</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Accessible</h5>
+                <p class="card-text text-body-secondary">Semantic HTML, focusable controls, and ARIA where required for inclusive UX.</p>
+                <span class="badge text-bg-success">A11y</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">Easy hosting</h5>
+                <p class="card-text text-body-secondary">Deploy on GitHub Pages or Netlify in minutes—no build steps needed.</p>
+                <span class="badge text-bg-dark">Static</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase Cards -->
+    <section class="py-5 bg-body-secondary">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <img src="https://picsum.photos/seed/alpha/800/500" class="card-img-top" alt="Project Alpha">
+              <div class="card-body">
+                <h5 class="card-title">Project Alpha</h5>
+                <p class="card-text text-body-secondary">A dashboard layout that blends cards and navs for crisp data visualization.</p>
+                <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalAlpha">Preview</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <img src="https://picsum.photos/seed/beta/800/500" class="card-img-top" alt="Project Beta">
+              <div class="card-body">
+                <h5 class="card-title">Project Beta</h5>
+                <p class="card-text text-body-secondary">Marketing-style hero with a feature grid and call-to-action footer.</p>
+                <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalBeta">Preview</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="card h-100">
+              <img src="https://picsum.photos/seed/gamma/800/500" class="card-img-top" alt="Project Gamma">
+              <div class="card-body">
+                <h5 class="card-title">Project Gamma</h5>
+                <p class="card-text text-body-secondary">A minimal landing page built from cards, badges, and responsive utilities.</p>
+                <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalGamma">Preview</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5">
+      <div class="container text-center">
+        <h3 class="fw-semibold mb-3">Ready to launch your idea?</h3>
+        <p class="text-body-secondary mb-4">We help students and teams ship polished UIs quickly—with Bootstrap defaults.</p>
+        <a href="contact.html" class="btn btn-primary btn-lg">Contact us</a>
+      </div>
+    </section>
+
+    <!-- Modals -->
+    <div class="modal fade" id="modalAlpha" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Project Alpha</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://picsum.photos/seed/alpha/1200/700" class="img-fluid rounded" alt="">
+            <p class="mt-3 mb-0 text-body-secondary">Built using cards, navs, and responsive grid utilities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalBeta" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Project Beta</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://picsum.photos/seed/beta/1200/700" class="img-fluid rounded" alt="">
+            <p class="mt-3 mb-0 text-body-secondary">Hero-led landing page with clear CTA and feature grid.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal fade" id="modalGamma" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Project Gamma</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img src="https://picsum.photos/seed/gamma/1200/700" class="img-fluid rounded" alt="">
+            <p class="mt-3 mb-0 text-body-secondary">Minimal layout using cards, badges, and spacing utilities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-auto border-top">
+      <div class="container py-4">
+        <div class="row gy-3 align-items-center">
+          <div class="col-md">
+            <span class="text-body-secondary">© <span id="year"></span> TechStack. Built with Bootstrap 5.</span>
+          </div>
+          <div class="col-md text-md-end">
+            <a href="about.html" class="link-secondary me-3">About</a>
+            <a href="contact.html" class="link-secondary">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
